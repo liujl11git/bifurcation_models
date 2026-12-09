@@ -1,0 +1,511 @@
+{
+  "common": {
+    "train_instances": 512,
+    "nval": 1000,
+    "ntest": 1000,
+    "domain_length": 6.283185307179586,
+    "curriculum_iters": [
+      2,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "curriculum_stage_epochs": [
+      0,
+      20,
+      40,
+      60,
+      80,
+      100
+    ],
+    "eval_iters": 40,
+    "num_latent_samples": 8,
+    "eval_num_latent_samples": 16,
+    "test_num_latent_samples": 16,
+    "latent_init_scale": 0.5,
+    "latent_init_alpha": 3.0,
+    "latent_init_ell": 8.0,
+    "epochs": 120,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "models": {
+    "energy": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p05": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.5,
+        0.2,
+        0.06,
+        0.02,
+        0.006,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p06": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.6,
+        0.233,
+        0.073,
+        0.023,
+        0.007,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p07": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.7,
+        0.267,
+        0.087,
+        0.027,
+        0.009,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p08": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.8,
+        0.3,
+        0.1,
+        0.03,
+        0.01,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p09": {
+      "seed": 1,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.9,
+        0.35,
+        0.115,
+        0.035,
+        0.012,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p10": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        1.0,
+        0.4,
+        0.13,
+        0.04,
+        0.013,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p11": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        1.1,
+        0.45,
+        0.145,
+        0.045,
+        0.015,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p12": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        1.2,
+        0.5,
+        0.16,
+        0.05,
+        0.016,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p20": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        2.0,
+        0.9,
+        0.28,
+        0.09,
+        0.028,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p25": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        2.5,
+        1.1,
+        0.35,
+        0.11,
+        0.035,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "p30": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        3.0,
+        1.35,
+        0.42,
+        0.135,
+        0.042,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "supervised": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 16,
+      "loss_mode": "supervised",
+      "supervised_weight": 1.0,
+      "energy_weight": 0.0,
+      "residual_weight": 0.0,
+      "val_selection_metric": "val_target_l2",
+      "diversity_stage_lambdas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "resolution": 64
+    },
+    "n96_energy": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 8,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resolution": 96
+    },
+    "n96_p05": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 8,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.5,
+        0.2,
+        0.06,
+        0.02,
+        0.006,
+        0.0
+      ],
+      "resolution": 96
+    },
+    "n96_p12": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 8,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        1.2,
+        0.5,
+        0.16,
+        0.05,
+        0.016,
+        0.0
+      ],
+      "resolution": 96
+    },
+    "n96_p20": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 8,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        2.0,
+        0.9,
+        0.28,
+        0.09,
+        0.028,
+        0.0
+      ],
+      "resolution": 96
+    },
+    "n96_supervised": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 8,
+      "loss_mode": "supervised",
+      "supervised_weight": 1.0,
+      "energy_weight": 0.0,
+      "residual_weight": 0.0,
+      "val_selection_metric": "val_target_l2",
+      "diversity_stage_lambdas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "resolution": 96
+    },
+    "n128_energy": {
+      "seed": 0,
+      "num_workers": 2,
+      "batch_size": 4,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resolution": 128
+    },
+    "n128_p05": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 4,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        0.5,
+        0.2,
+        0.06,
+        0.02,
+        0.006,
+        0.0
+      ],
+      "resolution": 128
+    },
+    "n128_p12": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 4,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        1.2,
+        0.5,
+        0.16,
+        0.05,
+        0.016,
+        0.0
+      ],
+      "resolution": 128
+    },
+    "n128_p20": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 4,
+      "loss_mode": "energy",
+      "supervised_weight": 0.0,
+      "energy_weight": 1.0,
+      "residual_weight": 1.0,
+      "val_selection_metric": "val_residual_l2",
+      "diversity_stage_lambdas": [
+        2.0,
+        0.9,
+        0.28,
+        0.09,
+        0.028,
+        0.0
+      ],
+      "resolution": 128
+    },
+    "n128_supervised": {
+      "seed": 0,
+      "num_workers": 0,
+      "batch_size": 4,
+      "loss_mode": "supervised",
+      "supervised_weight": 1.0,
+      "energy_weight": 0.0,
+      "residual_weight": 0.0,
+      "val_selection_metric": "val_target_l2",
+      "diversity_stage_lambdas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "resolution": 128
+    }
+  },
+  "architecture": {
+    "width": 32,
+    "modes": 32,
+    "block_depth": 1,
+    "basic_block_layers": 1,
+    "in_channels": 1,
+    "out_channels": 1,
+    "padding": 9,
+    "state_step_size": 0.2
+  },
+  "data_seeds": {
+    "64": 12100,
+    "96": 9100,
+    "128": 10100
+  },
+  "evaluation": {
+    "steps": 50,
+    "trajectories": 20,
+    "samples": 1000,
+    "batch_size": 32,
+    "seed": 0,
+    "cluster_thresholds": {
+      "64": 0.8,
+      "96": 0.6,
+      "128": 0.6
+    }
+  },
+  "refinement": {
+    "tol": 1e-07,
+    "max_steps": 30000,
+    "dt_schedule": [
+      0.6,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ]
+  }
+}

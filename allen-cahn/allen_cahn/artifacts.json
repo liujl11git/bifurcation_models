@@ -1,0 +1,646 @@
+{
+  "models": {
+    "energy": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda0_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda0_seed0_20260421_125559_0f0e2e11/best_model.pth",
+      "checkpoint_sha256": "68d596dfddc58e2d681de7eb37106c6a0d6a3afed1ea8a53eed359013a144e5c",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_full_eval/lambda0/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_final_states/lambda0/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.029990913346409798,
+          "best_residual_mean": 0.02993514947593212
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.03015451319515705,
+          "best_residual_mean": 0.030097974464297295
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/energy_only/final_states.npz"
+    },
+    "p05": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p1_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p1_seed0_20260421_125551_d04cede3/best_model.pth",
+      "checkpoint_sha256": "5d1be83081d752add3ba1a8090c89d50c5ac02c852ecaf3a05b0eaf09d3b6189",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_full_eval/lambda_p1/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_final_states/lambda_p1/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.0387243889272213,
+          "best_residual_mean": 0.03867780417203903
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.038902465254068375,
+          "best_residual_mean": 0.038855839520692825
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p05/final_states.npz"
+    },
+    "p06": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p06_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p06_seed0_20260724_035231_0332903d/best_model.pth",
+      "checkpoint_sha256": "0a585014fd46eeeeaa29885202bcf7a9f460d4d6c35bb440fdb261c6c7b5d640",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_full_eval/p06/test_trajectories.npz",
+      "states": "rebuttal/allen_cahn/results/task2_lambda_sweep/p06/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.038864389061927795,
+          "best_residual_mean": 0.038820210844278336
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.03903655335307121,
+          "best_residual_mean": 0.03899253159761429
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p06/final_states.npz"
+    },
+    "p07": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p07_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p07_seed0_20260724_035231_940aca1c/best_model.pth",
+      "checkpoint_sha256": "1bc8ff335e5345db9337b093723a6c1fd7bd5077292f9b214e1676133b834b12",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_full_eval/p07/test_trajectories.npz",
+      "states": "rebuttal/allen_cahn/results/task2_lambda_sweep/p07/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.0417049415409565,
+          "best_residual_mean": 0.041648607701063156
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.04184634983539581,
+          "best_residual_mean": 0.04178996756672859
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p07/final_states.npz"
+    },
+    "p08": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p2_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p2_seed0_20260422_132844_21139a14/best_model.pth",
+      "checkpoint_sha256": "92ea7bad61c836c9dbc2fe9fefd94fcaca63038d04ea1f6e09b8d9d62971096a",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_full_eval/lambda_p2/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_final_states/lambda_p2/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.04557487741112709,
+          "best_residual_mean": 0.045484308153390884
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.04570024088025093,
+          "best_residual_mean": 0.04560970887541771
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p08/final_states.npz"
+    },
+    "p09": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p09_seed1/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p09_seed1_20260724_151635_2d17bab7/best_model.pth",
+      "checkpoint_sha256": "5c587b84d40afb466c91bc0db8d5d55c7d2d6e1d8c3366e7e613b7c4e24a20f8",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_p09_seed_ablation_full_eval/seed1/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_p09_seed_ablation_final_states/seed1/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.0499153696000576,
+          "best_residual_mean": 0.049887318164110184
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.050245195627212524,
+          "best_residual_mean": 0.05021670088171959
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p09/final_states.npz"
+    },
+    "p10": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p10_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p10_seed0_20260724_035231_b139db74/best_model.pth",
+      "checkpoint_sha256": "2289041bfdaa95ab182c5591b187f972fa93497550b4693ea001cd16ce84cc96",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_full_eval/p10/test_trajectories.npz",
+      "states": "rebuttal/allen_cahn/results/task2_lambda_sweep/p10/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.06465917080640793,
+          "best_residual_mean": 0.06458622962236404
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.06483286619186401,
+          "best_residual_mean": 0.06475880742073059
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p10/final_states.npz"
+    },
+    "p11": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p11_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p11_seed0_20260724_053515_b2680460/best_model.pth",
+      "checkpoint_sha256": "4572687a2c6bd5cab4dee8a908243a67b4b5bd612fd39e3fd8b86287d3cea2ea",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_full_eval/p11/test_trajectories.npz",
+      "states": "rebuttal/allen_cahn/results/task2_lambda_sweep/p11/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.07066947966814041,
+          "best_residual_mean": 0.07056126743555069
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.07059082388877869,
+          "best_residual_mean": 0.07048258930444717
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p11/final_states.npz"
+    },
+    "p12": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p3_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p3_seed0_20260422_132813_183a8148/best_model.pth",
+      "checkpoint_sha256": "74f427a7e09394ed340be22ce51b0ddb15889f0503ee450deda70955bb829b9c",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_full_eval/lambda_p3/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_final_states/lambda_p3/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.07453326880931854,
+          "best_residual_mean": 0.0735609233379364
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.07440751045942307,
+          "best_residual_mean": 0.07346315681934357
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p12/final_states.npz"
+    },
+    "p20": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p5_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p5_seed0_20260422_132841_88b7290f/best_model.pth",
+      "checkpoint_sha256": "972ae6a6c606520da65e1a29d84634b70836143509b9eb75ab8dd5ad55733c45",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_full_eval/lambda_p5/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_final_states/lambda_p5/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.06280220299959183,
+          "best_residual_mean": 0.062306586652994156
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.06281890720129013,
+          "best_residual_mean": 0.062329649925231934
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p20/final_states.npz"
+    },
+    "p25": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p25_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p25_seed0_20260725_042406_66177daa/best_model.pth",
+      "checkpoint_sha256": "c760966d38a36c975cd6f8a72723949d2f511a99fb9842bc844393a1d7fbea02",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_full_eval/p25/test_trajectories.npz",
+      "states": "rebuttal/allen_cahn/results/task2_lambda_sweep/p25/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.037171147763729095,
+          "best_residual_mean": 0.036829859018325806
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.0371791273355484,
+          "best_residual_mean": 0.0368412546813488
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p25/final_states.npz"
+    },
+    "p30": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_rebuttal/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p30_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_lambda_p30_seed0_20260725_042406_c9f18333/best_model.pth",
+      "checkpoint_sha256": "367bee5c97d773ee3a73ae741609e4092ad8a0e5b83b876a569686ad46de0f56",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_full_eval/p30/test_trajectories.npz",
+      "states": "rebuttal/allen_cahn/results/task2_lambda_sweep/p30/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.10059225559234619,
+          "best_residual_mean": 0.09956186264753342
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.10057517886161804,
+          "best_residual_mean": 0.09960268437862396
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/p30/final_states.npz"
+    },
+    "imex": {
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_pure_imex_full/test/trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_pure_imex_full/test/final_states.npz",
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_pure_imex_full_refined_test/final_states.npz"
+    },
+    "supervised": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_supervised/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_supervised_random_grf_refcmp_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_supervised_random_grf_refcmp_seed0_20260423_234028_1b08ac6a/best_model.pth",
+      "checkpoint_sha256": "59e4f2853368a1cb1d0f72425ee4e31c7065546e27cd8154cd37577ac191d19e",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_full_eval/supervised_grf/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_eps001_implicit_5model_final_states/supervised_grf/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 32,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.3646899163722992,
+          "best_residual_mean": 0.3069482147693634
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.3632136285305023,
+          "best_residual_mean": 0.30633240938186646
+        }
+      },
+      "refined": "DEQ-FNO/checkpoints/fixedeps_eps001_lambda_sweep_refined_final_states/supervised_grf/final_states.npz"
+    },
+    "n96_energy": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda0_seed0/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda0_seed0_20260426_181444_e144aa11/best_model.pth",
+      "checkpoint_sha256": "e7624654770c5143fe02fd22fcc765054044f3e3690ef3b33a03a574295f2151",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n96_lambda0/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n96_lambda0/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 12,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.03981586918234825,
+          "best_residual_mean": 0.03903379291296005
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.03956959769129753,
+          "best_residual_mean": 0.03880167007446289
+        }
+      }
+    },
+    "n96_p05": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda_p1_seed0/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda_p1_seed0_20260427_205123_f5344e79/best_model.pth",
+      "checkpoint_sha256": "efca4cd6352fa433bd9338eb7419b70c02639d0a6a48f093fa689e99face64a7",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n96_lambda_p1/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n96_lambda_p1/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 12,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.0388362854719162,
+          "best_residual_mean": 0.03793247789144516
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.038669977337121964,
+          "best_residual_mean": 0.03778282552957535
+        }
+      }
+    },
+    "n96_p12": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda_p3_seed0/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda_p3_seed0_20260427_205126_a4a26928/best_model.pth",
+      "checkpoint_sha256": "a263d1ab5d103fe3e3d72612e760f35653eeba36585b285c676fd19e61604c33",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n96_lambda_p3/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n96_lambda_p3/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 12,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.035454049706459045,
+          "best_residual_mean": 0.03531966730952263
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.03529312089085579,
+          "best_residual_mean": 0.03515827655792236
+        }
+      }
+    },
+    "n96_p20": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda_p5_seed0/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_lambda_p5_seed0_20260427_205124_31e15f96/best_model.pth",
+      "checkpoint_sha256": "549c29fda17daa81a289c4d7973dc6a97516bed22f1ff637ce056fb85544fc3c",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n96_lambda_p5/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n96_lambda_p5/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 12,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.12374459952116013,
+          "best_residual_mean": 0.1147455945611
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.12386931478977203,
+          "best_residual_mean": 0.11474929004907608
+        }
+      }
+    },
+    "n96_supervised": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_supervised/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_supervised_random_grf_rescmp_seed0/implicit_eps0p01_n96_ampx2_n512_w32_bbl1_grf_supervised_random_grf_rescmp_seed0_20260428_155943_bca1ff6b/best_model.pth",
+      "checkpoint_sha256": "fdc53e1baac532cb778d93d8aa264dabcf9c17fffb35ffad7fa836011e3ad557",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_supervised_full_eval/n96_supervised_grf/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_supervised_final_states/n96_supervised_grf/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 12,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.3562164008617401,
+          "best_residual_mean": 0.3057849705219269
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.35569679737091064,
+          "best_residual_mean": 0.30597785115242004
+        }
+      }
+    },
+    "n128_energy": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda0_seed0/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda0_seed0_20260426_181444_c166d39f/best_model.pth",
+      "checkpoint_sha256": "b97aeaec10ca56adb3eec0a8ea45c4005daa96fc06b4a20ecfba7adb32498f54",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n128_lambda0/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n128_lambda0/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 4,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.05325258895754814,
+          "best_residual_mean": 0.046825770288705826
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.052883781492710114,
+          "best_residual_mean": 0.04652617871761322
+        }
+      }
+    },
+    "n128_p05": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda_p1_seed0/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda_p1_seed0_20260427_233649_183ab1a0/best_model.pth",
+      "checkpoint_sha256": "5992593377477cbb8001a3fe375a99f1d71b6ab38e6269369f4fd7043bfd071e",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n128_lambda_p1/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n128_lambda_p1/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 4,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.05291510745882988,
+          "best_residual_mean": 0.04291723296046257
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.052512817084789276,
+          "best_residual_mean": 0.042568109929561615
+        }
+      }
+    },
+    "n128_p12": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda_p3_seed0/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda_p3_seed0_20260427_234054_97bdb979/best_model.pth",
+      "checkpoint_sha256": "41c9b7ac5d2b840e1cff95c9ebaa3269f58b3a0ef7d0d1b1426e3b4332f6eba4",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n128_lambda_p3/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n128_lambda_p3/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 4,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.057406507432460785,
+          "best_residual_mean": 0.04395585134625435
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.05696476995944977,
+          "best_residual_mean": 0.0435737669467926
+        }
+      }
+    },
+    "n128_p20": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_grf/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda_p5_seed0/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_lambda_p5_seed0_20260427_232334_710c8b67/best_model.pth",
+      "checkpoint_sha256": "3ae66db17442c2e958fd79ecac0a654328e79e3841a7304fe335150e025db86f",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_full_eval/n128_lambda_p5/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_implicit_final_states/n128_lambda_p5/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 4,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.05303030088543892,
+          "best_residual_mean": 0.051315877586603165
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.05316532030701637,
+          "best_residual_mean": 0.05141134187579155
+        }
+      }
+    },
+    "n128_supervised": {
+      "checkpoint": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_resolution_supervised/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_supervised_random_grf_rescmp_seed0/implicit_eps0p01_n128_ampx2_n512_w32_bbl1_grf_supervised_random_grf_rescmp_seed0_20260428_155943_933f9829/best_model.pth",
+      "checkpoint_sha256": "98180d1413bc9be5efa60803de53f68e81f6ba42667c5bf6fded510c7cbd744c",
+      "trajectories": "DEQ-FNO/checkpoints/fixedeps_resolution_supervised_full_eval/n128_supervised_grf/test_trajectories.npz",
+      "states": "DEQ-FNO/checkpoints/fixedeps_resolution_supervised_final_states/n128_supervised_grf/test_final_states.npz",
+      "evaluation": {
+        "model": "deq_simple",
+        "num_trajectories": 20,
+        "implicit_steps": 50,
+        "batch_size_samples": 4,
+        "seed": 0,
+        "train": {
+          "num_samples": 10000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.3645996153354645,
+          "best_residual_mean": 0.3015710413455963
+        },
+        "test": {
+          "num_samples": 1000,
+          "num_trajectories": 20,
+          "final_residual_mean": 0.3655253052711487,
+          "best_residual_mean": 0.3028925061225891
+        }
+      }
+    }
+  },
+  "data": {
+    "n64": "ac_grf_forcing_level4_amp_x2_fixed_eps/eps_0p01/ac_grf_forcing_dataset.npz",
+    "n64_labels": "ac_grf_forcing_level4_amp_x2_fixed_eps/eps_0p01/labels_current_twoinit_tol1e-5/ac_labels_twoinit_current.npz",
+    "n96": "ac_grf_forcing_level4_amp_x2_fixed_eps_resolution_suite/eps0p01_n96/ac_grf_forcing_dataset.npz",
+    "n96_labels": "ac_grf_forcing_level4_amp_x2_fixed_eps_resolution_suite/eps0p01_n96/labels_current_twoinit_tol1e-5/ac_labels_twoinit_current.npz",
+    "n128": "ac_grf_forcing_level4_amp_x2_fixed_eps_resolution_suite/eps0p01_n128/ac_grf_forcing_dataset.npz",
+    "n128_labels": "ac_grf_forcing_level4_amp_x2_fixed_eps_resolution_suite/eps0p01_n128/labels_current_twoinit_tol1e-5/ac_labels_twoinit_current.npz"
+  },
+  "source_commit": "4db90e7",
+  "files": {
+    "table16/bptt/stability_summary.json": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/bptt_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_bptt_seed0_20260726_020206_ace2e80e/stability_summary.json",
+    "table16/bptt/metrics.jsonl": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/bptt_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_bptt_seed0_20260726_020206_ace2e80e/metrics.jsonl",
+    "table16/bptt/resolved_config.yaml": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/bptt_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_bptt_seed0_20260726_020206_ace2e80e/resolved_config.yaml",
+    "table16/bptt/best_model.pth": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/bptt_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_bptt_seed0_20260726_020206_ace2e80e/best_model.pth",
+    "table16/equilibrium/stability_summary.json": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/equilibrium_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_equilibrium_seed0_20260726_020206_ebbd1557/stability_summary.json",
+    "table16/equilibrium/metrics.jsonl": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/equilibrium_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_equilibrium_seed0_20260726_020206_ebbd1557/metrics.jsonl",
+    "table16/equilibrium/resolved_config.yaml": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/equilibrium_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_equilibrium_seed0_20260726_020206_ebbd1557/resolved_config.yaml",
+    "table16/equilibrium/best_model.pth": "DEQ-FNO/checkpoints/allen_cahn_periodic_fixedeps_amp_grf_stability_suite/equilibrium_seed0/implicit_eps0p01_ampx2_n512_w32_bbl1_grf_stability_equilibrium_seed0_20260726_020206_ebbd1557/best_model.pth",
+    "table15/alpha1.npz": "rebuttal/allen_cahn/results/task5_init_calpha_full/div_p12/alpha/alpha_1p0.npz",
+    "table15/alpha2.npz": "rebuttal/allen_cahn/results/task5_init_calpha_full/div_p12/alpha/alpha_2p0.npz",
+    "table15/alpha3.npz": "rebuttal/allen_cahn/results/task5_init_calpha_full/div_p12/alpha/alpha_3p0.npz",
+    "table15/alpha4.npz": "rebuttal/allen_cahn/results/task5_init_calpha_full/div_p12/alpha/alpha_4p0.npz",
+    "convergence/energy/learned.npz": "lambda0_ai_numerical_hybrid_bundle/data/learned/test_curves.npz",
+    "convergence/energy/learned_summary.json": "lambda0_ai_numerical_hybrid_bundle/data/learned/summary.json",
+    "convergence/energy/imex.npz": "lambda0_ai_numerical_hybrid_bundle/data/imex/test_curves.npz",
+    "convergence/energy/imex_summary.json": "lambda0_ai_numerical_hybrid_bundle/data/imex/summary.json",
+    "convergence/energy/hybrid.npz": "lambda0_ai_numerical_hybrid_bundle/data/hybrid/test_curves.npz",
+    "convergence/energy/hybrid_summary.json": "lambda0_ai_numerical_hybrid_bundle/data/hybrid/summary.json",
+    "convergence/p10/learned.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p10/learned/test_curves.npz",
+    "convergence/p10/learned_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p10/learned/summary.json",
+    "convergence/p10/imex.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p10/imex/test_curves.npz",
+    "convergence/p10/imex_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p10/imex/summary.json",
+    "convergence/p10/hybrid.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p10/hybrid/test_curves.npz",
+    "convergence/p10/hybrid_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p10/hybrid/summary.json",
+    "convergence/p11/learned.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p11/learned/test_curves.npz",
+    "convergence/p11/learned_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p11/learned/summary.json",
+    "convergence/p11/imex.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p11/imex/test_curves.npz",
+    "convergence/p11/imex_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p11/imex/summary.json",
+    "convergence/p11/hybrid.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p11/hybrid/test_curves.npz",
+    "convergence/p11/hybrid_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p11/hybrid/summary.json",
+    "convergence/p12/learned.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p3/learned/test_curves.npz",
+    "convergence/p12/learned_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p3/learned/summary.json",
+    "convergence/p12/imex.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p3/imex/test_curves.npz",
+    "convergence/p12/imex_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p3/imex/summary.json",
+    "convergence/p12/hybrid.npz": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p3/hybrid/test_curves.npz",
+    "convergence/p12/hybrid_summary.json": "DEQ-FNO/checkpoints/fixedeps_n64_lambda_compare/lambda_p3/hybrid/summary.json",
+    "banks/convergence.npz": "DEQ-FNO/checkpoints/fixedeps_resolution_learned_vs_imex/n64/z0_bank.npz",
+    "banks/table4_imex.npz": "DEQ-FNO/checkpoints/fixedeps_eps001_pure_imex_from_p5_z0/test_z0_bank.npz"
+  }
+}

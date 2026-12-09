@@ -1,0 +1,8 @@
+# Tested: Python 3.8, CUDA 12.1. Install the appropriate PyTorch wheel for your GPU.
+torch==2.4.1
+torch_geometric==2.6.1
+numpy==1.24.3
+scipy==1.10.1
+networkx==3.1
+matplotlib==3.7.5
+# Optional: gurobipy (tested 11.0.3), with a suitable license.
